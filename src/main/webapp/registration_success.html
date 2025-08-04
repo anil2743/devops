@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registration Successful</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+
+
+    <style>
+
+        body {
+
+            font-family: 'Arial', sans-serif;
+
+            background: linear-gradient(135deg, #667eea, #764ba2);
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            height: 100vh;
+
+            margin: 0;
+
+        }
+
+
+
+        .popup-content {
+
+            background: white;
+
+            padding: 40px;
+
+            border-radius: 15px;
+
+            width: 400px;
+
+            text-align: center;
+
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+            animation: fadeIn 0.5s ease-in-out;
+
+        }
+
+
+
+        @keyframes fadeIn {
+
+            from { opacity: 0; transform: translateY(-20px); }
+
+            to { opacity: 1; transform: translateY(0); }
+
+        }
+
+
+
+        h4 {
+
+            color: #333;
+
+            font-size: 24px;
+
+            margin-bottom: 20px;
+
+        }
+
+
+
+        .btn-container {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            margin-top: 30px;
+
+        }
+
+
+
+        .btn {
+
+            padding: 10px 20px;
+
+            border-radius: 25px;
+
+            font-weight: 700;
+
+            text-decoration: none;
+
+            transition: all 0.3s ease;
+
+            border: 2px solid transparent;
+
+        }
+
+
+
+        .btn-back {
+
+            background: #fff;
+
+            color: #f14b23;
+
+            border-color: #f14b23;
+
+        }
+
+
+
+        .btn-back:hover {
+
+            background: #f14b23;
+
+            color: #fff;
+
+        }
+
+
+
+        .btn-upload {
+
+            background: #fff;
+
+            color: green;
+
+            border-color: green;
+
+        }
+
+
+
+        .btn-upload:hover {
+
+            background: green;
+
+            color: #fff;
+
+        }
+
+
+
+        .icon {
+
+            font-size: 50px;
+
+            color: #4CAF50;
+
+            margin-bottom: 20px;
+
+            animation: bounce 1.5s infinite;
+
+        }
+
+
+
+        @keyframes bounce {
+
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+
+            40% { transform: translateY(-20px); }
+
+            60% { transform: translateY(-10px); }
+
+        }
+
+
+
+        @media (max-width: 480px) {
+
+            .popup-content {
+
+                width: 90%;
+
+                padding: 20px;
+
+            }
+
+
+
+            h4 {
+
+                font-size: 20px;
+
+            }
+
+
+
+            .btn {
+
+                padding: 8px 16px;
+
+                font-size: 14px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="popup-content">
+
+        <i class="fa fa-check-circle icon"></i>
+
+        <h4>Registration Successful!</h4>
+
+        <div class="btn-container">
+
+            <a href="registration.jsp" class="btn btn-back">Back</a>
+
+            <a href="upload_documents.jsp" class="btn btn-upload">Upload Your Files</a>
+
+        </div>
+
+    </div>
+
+
+
+    <script>
+
+        function validatePassword() {
+
+            const password = document.getElementById("password").value;
+
+            const cpassword = document.getElementById("cpassword").value;
+
+
+
+            if (password !== cpassword) {
+
+                alert("Passwords do not match.");
+
+                return false;
+
+            }
+
+            return true;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
+
+
+

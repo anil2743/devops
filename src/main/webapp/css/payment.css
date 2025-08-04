@@ -1,0 +1,95 @@
+body {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(0, 0, 0, 0.1));
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .card {
+    backdrop-filter: blur(0px);
+    background-color:white rgb(192, 187, 187, 0.75);
+    border-radius: 15px;
+  }
+  
+  h1, h2 {
+    text-align: center;
+    color: #333;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+  }
+  
+  .payment-section {
+    display: none;
+    margin-top: 20px;
+  }
+  
+  .row div {
+    transition: background-color 0.3s ease;
+  }
+  
+  .row div:hover {
+    background-color: rgba(0, 123, 255, 0.1);
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  
+  .btn {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .btn:hover {
+    background-color: #007bff;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.4);
+  }
+  
+  label {
+    font-weight: bold;
+  }
+  
+  .text-center img {
+    max-width: 250px;
+    margin-top: 20px;
+  }
+  
+  .text-center p {
+    font-size: 1.5rem;
+  }
+  
+  input[type="radio"] + label {
+    margin-left: 10px;
+    font-size: 1rem;
+  }
+  
+  input[type="radio"]:checked + label {
+    font-weight: bold;
+    color: #007bff;
+  }
+  
+/* Button Styling */
+.btn {
+    font-size: 1.4rem; /* Smaller font size */
+    padding: 0.4rem 0.8rem; /* Compact padding */
+    transition: all 0.3s ease-in-out;
+    display: block; /* Ensure buttons take only required width */
+    margin: 0 auto; /* Center the button horizontally */
+    width: 60%; /* Button adjusts to text content */
+  }
+  
+  .btn:hover {
+    background-color: #007bff;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.4);
+    transform: scale(1.05); /* Slight scaling effect */
+  }
+  
+  
+  @media (max-width: 768px) {
+    .fs-1 {
+      font-size: 2rem;
+    }
+  
+    h1, h2 {
+      font-size: 1.5rem;
+    }
+  }
+  

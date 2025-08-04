@@ -1,0 +1,352 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    overflow: hidden; /* Prevent scrolling on the entire page */
+}
+
+/* Container for the entire layout */
+.container {
+    display: flex;
+    height: 100vh;
+    overflow: hidden; /* Prevent scrolling inside container */
+}
+
+/* Video List Section */
+.video-list {
+    flex: 1;
+    background-color: #fff;
+    overflow-y: auto;
+    border-right: 1px solid #ddd;
+}
+
+/* Course Header */
+.course-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    z-index: 10;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.course-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+    margin-left: 30px;
+}
+
+/* Progress Bar */
+.progress-bar-container {
+    width: 70%;
+    background-color: #ddd;
+    height: 20px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: indigo;
+    width: 0%;
+    border-radius: 10px;
+}
+
+.progress-percentage {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+/* Hamburger Menu (Mobile) */
+.hamburger-menu {
+    display: none;
+    position: absolute;
+    top: 30px;
+    right: 24px;
+    z-index: 2000;
+    cursor: pointer;
+}
+
+.hamburger-menu i {
+    font-size: 25px;
+    color: #333;
+}
+
+/* Video Items */
+.video-item {
+    padding: 15px;
+    margin: 10px 20px;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    background-color: blue;
+    text-align: center;
+}
+
+.video-item:hover {
+    transform: scale(1.02);
+}
+
+/* Video Player Section */
+.video-player-container {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    overflow: hidden; /* Prevent scrolling in video player */
+}
+
+.video-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+video {
+    width: 100%;
+    max-width: 800px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    margin: 0 auto;
+    display: block; /* Ensures proper centering */
+}
+
+/* Buttons */
+.payment-button, .assessment-button, .certificate-button {
+    margin: 10px 20px;
+    padding: 10px 15px;
+    background-color: #007bff;
+    width: 90%;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    text-align: center;
+}
+
+.disabled {
+    background-color: #ddd;
+    color: #999;
+    cursor: default;
+    pointer-events: none;
+}
+
+.blink {
+    animation: blink 1s infinite;
+}
+
+/* Assessment Container */
+.assessment-container {
+    display: none;
+    flex: 2;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff;
+    border-left: 1px solid #ddd;
+    overflow: hidden; /* Prevent scrolling in assessment */
+}
+
+/* Video Item States */
+.video-item.locked {
+    background-color: grey !important;
+    color: white !important;
+    cursor: not-allowed !important;
+    opacity: 0.7 !important;
+}
+
+.video-item.completed {
+    background-color: #4caf50 !important;
+    color: #fff !important;
+}
+
+.video-item.disabled {
+    background-color: #ddd !important;
+    color: #999 !important;
+    cursor: not-allowed !important;
+}
+
+/* Bottom Buttons */
+.bottom-buttons {
+    display: none; /* Hidden by default for all views */
+    justify-content: space-between;
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+    right: 10px;
+    z-index: 1000;
+}
+
+.bottom-button {
+    flex: 1;
+    margin: 0 5px;
+    padding: 10px;
+    text-align: center;
+    background-color: #17a2b8 !important;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.bottom-button:hover {
+    background-color: #0056b3;
+}
+
+.bottom-button:active {
+    background-color: #004085;
+}
+
+/* Responsive Styles */
+@media (min-width: 769px) {
+    .bottom-buttons {
+        display: none; /* Completely hidden in laptop view */
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        overflow: hidden; /* Ensure no scrolling on mobile/tablet */
+    }
+
+    .container {
+        flex-direction: column;
+        height: 100vh;
+        overflow: hidden; /* Prevent scrolling inside container */
+    }
+
+    .video-list {
+        display: block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 80%;
+        height: 100%;
+        background-color: #fff;
+        z-index: 1000;
+        overflow-y: auto;
+        transition: transform 0.3s ease-in-out;
+        transform: translateX(-100%);
+    }
+
+    .video-list.open {
+        transform: translateX(0);
+    }
+
+    .video-player-container, .assessment-container {
+        width: 100%;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px 0; /* Reduced side padding, keep vertical padding */
+        overflow: hidden; /* Prevent scrolling */
+    }
+
+    video {
+        width: calc(100% - 40px); /* Equal 20px margin on left and right */
+        max-width: 100%; /* Ensures it doesn't exceed container */
+        height: auto; /* Maintains aspect ratio */
+        margin: 20px 20px; /* Equal margins on all sides */
+        box-sizing: border-box; /* Includes border in width calculation */
+    }
+
+    .hamburger-menu {
+        display: block;
+    }
+
+    .course-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .progress-bar-container {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .backdrop {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 80%;
+        width: 20%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+    }
+
+    .backdrop.show {
+        display: block;
+    }
+
+    .bottom-buttons {
+        display: flex; /* Visible in mobile/tablet view by default */
+    }
+
+    /* Hide bottom buttons when menu is open in mobile/tablet */
+    .video-list.open + .video-player-container + .assessment-container + .bottom-buttons {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .course-title {
+        font-size: 20px;
+    }
+
+    .video-title {
+        font-size: 18px;
+    }
+
+    .video-item {
+        font-size: 14px;
+        padding: 10px;
+        width: 80%;
+    }
+
+    .payment-button, .assessment-button, .certificate-button {
+        width: 85%;
+    }
+
+    .video-player-container {
+        padding: 15px 0; /* Reduced side padding for smaller screens */
+    }
+
+    video {
+        width: calc(100% - 30px); /* Equal 15px margin on left and right */
+        margin: 15px 15px; /* Adjusted equal margins for smaller screens */
+    }
+}
+
+/* Blink Animation */
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}

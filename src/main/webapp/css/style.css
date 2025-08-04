@@ -1,0 +1,421 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap");
+/*---------------------
+-----------------------
+welcome page style css starts 
+-----------------------
+-------------------------*/
+*{
+      margin: 0;
+      padding: 0;
+      text-decoration: none;
+      list-style: none;
+    }
+    
+    .samplenav_h{
+      color:#fff;
+      margin-top: -35%;
+      margin-left: 8%;
+      font-size: 70px;
+    }
+    .samplenav_p{
+      color:#fff;
+      font-weight:600;
+      margin-left: 12%;
+      line-height: 150%;
+    }
+    
+    /*
+    .logo{
+      margin-left: -20%;
+      color: #8ff9ea;
+    }
+    
+    */
+    
+    /*
+    header{f73a0c
+      height: 100vh;
+      background-image: url('images/banners/img_4.png');
+      background-size: cover;
+    }
+    */
+    .navbar1{
+      position: absolute;
+      padding: 50px;
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .navbar1 a {
+      color:#48fcfa;
+      font-weight: 700;
+    }
+    .navbar1 a:hover{
+      color:#f73a0c;
+      text-decoration: none;
+    }
+    .navbar1 .logo {
+      font-size: 2em;
+      font-weight: bold;
+
+    }
+    .navbar1 .nav-links {
+      display: flex;
+      align-items: center;
+    }
+    .navbar1 .nav-links ul{
+      display: flex;
+       margin-left: 290px;
+    }
+    .navbar1 .nav-links ul li{
+      margin: 0 25px;
+      font-size: 20px;
+      font-weight: 600;
+           
+    }
+    .navbar1 .nav-links ul li.active a:hover{
+      color:#fff;
+      font-weight: 700;
+    }
+    .navbar1 .nav-links ul li.active a{
+      color:#f73a0c;
+      font-weight: 800;
+    }
+    .navbar1 .menu-hamburger{
+      display: none;
+      width: 35px;
+      position: absolute;
+      top: 50px;
+      right: 50px;
+    }
+
+    /*.navbar2 a {
+      color: #000;
+      font-weight: 600;
+    }
+    .navbar2{
+      position: absolute;
+      padding: 50px;
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .navbar2 .menu-hamburger{
+      display: none;
+      width: 35px;
+      position: absolute;
+      top: 50px;
+      right: 50px;
+      background-color: #000;
+      padding: 8%;
+      border-radius: 5%;
+    }*/
+
+    
+    @media screen and (max-width:900px){
+      .navbar1{
+        padding: 0;
+
+      }
+      .navbar1 .logo {
+      position: absolute;
+      top: 50px;
+      left: 50px;
+    }
+      .navbar1 .menu-hamburger{
+        display: block;
+      }
+      .nav-links{
+        top: 0;
+        left: 0;
+        position: absolute;
+        background-color: rgba(255, 255, 255, 0.20);
+        backdrop-filter: blur(8px);
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: -100%;
+        transition: all 0.5s ease;
+
+      }
+      .nav-links.mobile-menu{
+      margin-left: 0;
+    }
+      .nav-links ul{
+        display: flex;
+        flex-direction: column;
+        align-items: center;  
+      }
+      .navbar1 .nav-links ul li{
+      margin: 25px 0;
+      font-size: 1.2em;
+      margin-top: 10%;
+    }
+    
+    }
+
+
+/*-----welcome page banner style start  -----*/
+         #colbyb{
+           font-size: 4rem;
+           margin-top: 200px;
+           margin-left: 45%;
+         }
+/*-----welcome page banner style stop  -----*/
+
+/*----- our domain styles starts ---------- */
+        
+        .our_domains{
+            margin-top: 30%;
+            color: #17a2b8;
+        }
+        .services-container {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            max-width: 1000px;
+            margin-top: 3%;
+        }
+        .ourdomains_section{
+        background-color:#f1f1f1;
+        padding:3%;
+        }
+        .service-card {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 150px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            margin-top: 5%;
+        }
+
+         .service-card:hover {
+            transform: translatey(-10px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-description {
+            font-size: 1.21em;
+            color: #555;
+            margin-bottom: 30px;
+            margin-top: 10px;
+        }
+        .service-title {
+            font-size: 1.5em;
+            margin-bottom: 1px;
+            margin-top: 15px;
+            color: #333;
+        }
+/*----- our domain styles stop ---------- */ 
+
+/*----- our services styles starts ---------- */
+    
+       .our_services{
+            margin-top: 5%;
+            color: darkblue;
+        }
+        /* Service Card Styles */
+        .service-card1 {
+         
+          transition: transform 0.3s, box-shadow 0.3s;
+          border: none;
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+          padding: 3px;
+/*          text-align: justify;*/
+        }
+
+        .service-card1:hover {
+          transform: scale(1.05);
+          box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        }
+
+        .service-card1 .card-body {
+          padding: 30px 20px;
+        }
+
+        .card-title {
+          font-size: 1.5em;
+          font-weight: 600;
+          color: #f73a0c;
+          text-align: center;
+        }
+
+        .card-text {
+          color: #666;
+        }
+
+        .services_div3{
+          margin-top: 3%;
+          text-align: center
+        }
+
+        .button-container {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin-top: 10%;
+          text-decoration: none;
+          margin-left: 35%;
+        }
+
+        /* Learn More Button */
+        .learn-more-btn {
+          display: inline-flex;
+          align-items: center;
+          padding: 12px;
+          font-size: 16px;
+          font-weight: bold;
+          color: #0056b3;
+          text-decoration: none;
+          border-radius: 5px;
+        }
+
+        .learn-more-btn:hover {
+          text-decoration: none;
+          color: #007bff;
+        }
+
+/*----- our services styles end ---------- */ 
+
+/*----- our journey styles start ---------- */
+
+      /* .ourjourney_img{
+        width: 110%;
+        height: 110%;
+        margin-top: 5%;
+       }*/
+
+       .ourjourney_h6{
+        color:darkcyan;
+        font-weight: bold;
+        margin-top: 10%;
+       }
+
+       .ourjourney_h2{
+         margin-top: 10px;
+         font-size: 40px;
+         color: darkblue;
+         margin-bottom: 10%;
+       }
+
+       .ourjourney_h4{
+        margin-top: 10%;
+        padding: 0px;
+       }
+
+       .ourjourney_p{
+        margin-bottom: 15%;
+       }
+
+       .ourjourney_span1{
+        background-color: #f848fd;
+        color: #fff;
+        padding: 8%;
+        border-radius: 70%;
+        font-size: 25px;
+        font-weight: 700;
+       }
+
+       .ourjourney_span2{
+        background-color: #fd4892;
+        color: #fff;
+        padding: 8%;
+        border-radius: 70%;
+        font-size: 25px;
+        font-weight: 700;
+       }
+
+       .ourjourney_span3{
+        background-color: #57d6d8;
+        color: #fff;
+        padding: 8%;
+        border-radius: 70%;
+        font-size: 25px;
+        font-weight: 700;
+       }
+
+       .ourjourney_span4{
+        background-color: #9566f2;
+        color: #fff;
+        padding: 8%;
+        border-radius: 70%;
+        font-size: 25px;
+        font-weight: 700;
+       }
+/*----- our journey styles end ---------- */
+
+/*----- navbar2 styles start ---------- */
+
+        .navbar .nav-item:not(:last-child) {
+		  margin-right: 35px;
+		}
+		
+		.dropdown-toggle::after {
+		   transition: transform 0.15s linear; 
+		}
+		
+		.show.dropdown .dropdown-toggle::after {
+		  transform: translateY(3px);
+		}
+		
+		#active{
+		      font-weight: 600;
+		      color:orange;
+		    }
+		#link{
+		    color: white;
+		    position: absolute;
+		    top: 346%;
+		    left: 78%;
+		    
+		}
+
+/*----- navbar2 styles start ---------- */
+
+
+
+/*---------------------
+-----------------------
+welcome to domains page style css starts 
+-----------------------
+-------------------------*/ 
+
+
+/*----- Domains page styles start ---------- */ 		
+	
+	
+		
+/*----- Domains page styles end ---------- */ 
+
+
+
+
+/*----- footer styles start ---------- */
+
+        #foo{
+          background-color: #022e35;
+          color: #fff;
+          width: 100%;
+        }
+        .colbyf{
+          color: #f73a0c;
+        }
+        #linespacingfooter{
+              line-height: 1.6em;
+              letter-spacing: 1px;
+         }
+         #linespacingfooter a{
+              line-height: 1.6em;
+              letter-spacing: 1px;
+              color:#fff;
+         }
+
+/*----- footer styles end ---------- */      
+
